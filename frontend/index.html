@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchMind</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#" aria-label="ResearchMind home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-name">ResearchMind <span>/ workspace</span></span>
+    </a>
+    <a class="header-link" href="#research-workflow">How the research works <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="Research workspace">
+    <div class="hero-copy">
+      <div class="eyebrow">An AI-assisted research workspace</div>
+      <h1 class="title">From question<br>to <span>evidence.</span></h1>
+      <p class="sub">Explore a topic, follow its sources, and shape the findings into a thoughtful research report — all in one place.</p>
+      <div class="hero-note"><span class="live-dot" aria-hidden="true"></span> Four focused stages. One clear research trail.</div>
+    </div>
+    <section class="research-card" aria-label="Start a research report">
+      <div class="label">Start with a question</div>
+      <p class="field-hint">What would you like to understand?</p>
+      <input id="topic" maxlength="200" placeholder="e.g. How is fusion energy progressing?" autocomplete="off" aria-label="Research topic">
+      <button id="run" class="primary">Begin research <span aria-hidden="true">→</span></button>
+      <div class="examples">
+        <p class="example-label">Need a starting point? Try one of these</p>
+        <div id="examples"></div>
+      </div>
+    </section>
+  </section>
+
+  <section class="workflow-card" id="research-workflow" aria-labelledby="workflow-title">
+    <div class="workflow-head">
+      <div>
+        <div class="section-kicker">The process</div>
+        <h2 class="ph" id="workflow-title">Research workflow</h2>
+      </div>
+      <span class="workflow-count">4 STAGES</span>
+    </div>
+    <div class="progress-block">
+      <div class="progress-copy">
+        <span id="progress-label">Ready when you are</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div id="progress" class="progress-track" role="progressbar" aria-label="Research pipeline progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% — Ready when you are">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </div>
+    <div>
+      <div id="steps"></div>
+    </div>
+    <div class="workflow-foot">Each stage builds on the last, from discovery through critical review.</div>
+  </section>
+
+  <div id="error" class="error-box" hidden></div>
+
+  <section id="results" class="results-section" aria-labelledby="results-title" hidden>
+    <div class="results-head">
+      <div>
+        <div class="section-kicker">Your research brief</div>
+        <h2 class="results-title" id="results-title">Findings &amp; sources</h2>
+      </div>
+      <div class="score-wrap">
+        <span class="score"><b id="score">N/A</b><span>/ 10 review</span></span>
+        <span id="verdict" class="verdict"></span>
+      </div>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="panel" id="panel"></div>
+    <button id="download" class="chip download">Download report (.md) ↓</button>
+  </section>
+
+  <div class="evidence-note" id="evidence-note">
+    <span class="evidence-mark" aria-hidden="true">✳</span>
+    <span><strong>Research, made legible.</strong> Search results, source material, the finished report, and its review stay available together so you can trace how the brief came together.</span>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
