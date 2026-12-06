@@ -4,25 +4,6 @@ ResearchMind is a multi-agent AI system that turns any topic into a sourced rese
 
 ---
 
-## 📸 Output Screenshots
-
-<table>
-  <tr>
-    <td align="center"><b>1. Home screen</b><br><img src="Output%20SS/1.png" width="450"></td>
-    <td align="center"><b>2. Report</b><br><img src="Output%20SS/2.png" width="450"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>3. Critic Feedback</b><br><img src="Output%20SS/3.png" width="450"></td>
-    <td align="center"><b>4. Search Results</b><br><img src="Output%20SS/4.png" width="450"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>5. Scraped Content</b><br><img src="Output%20SS/5.png" width="450"></td>
-    <td align="center"><b>6. Sources</b><br><img src="Output%20SS/6.png" width="450"></td>
-  </tr>
-</table>
-
----
-
 ## ✨ Features
 
 - **Four-stage pipeline:** search, scrape, write and critique, each handled by a dedicated component.
